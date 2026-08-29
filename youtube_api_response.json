@@ -1,0 +1,1264 @@
+{
+  "items": [
+    {
+      "id": {
+        "videoId": "youtube_1000"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-20T20:01:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6411",
+        "likeCount": "534",
+        "commentCount": "27"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1001"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-23T21:00:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "8045",
+        "likeCount": "320",
+        "commentCount": "29"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1002"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-11T14:27:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "5243",
+        "likeCount": "173",
+        "commentCount": "14"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1003"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-07T06:07:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1508",
+        "likeCount": "18",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1004"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-14T15:02:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9678",
+        "likeCount": "565",
+        "commentCount": "30"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1005"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-20T20:09:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2750",
+        "likeCount": "135",
+        "commentCount": "7"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1006"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-25T21:23:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "10968",
+        "likeCount": "383",
+        "commentCount": "27"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1007"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-15T14:07:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3566",
+        "likeCount": "138",
+        "commentCount": "13"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1008"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T04:58:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3112",
+        "likeCount": "79",
+        "commentCount": "8"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1009"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-19T03:18:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3830",
+        "likeCount": "73",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1010"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-03T18:25:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "4176",
+        "likeCount": "491",
+        "commentCount": "34"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1011"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-15T02:35:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3723",
+        "likeCount": "79",
+        "commentCount": "7"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1012"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-10T21:19:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "10608",
+        "likeCount": "535",
+        "commentCount": "50"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1013"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-19T20:23:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "9309",
+        "likeCount": "436",
+        "commentCount": "43"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1014"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-18T08:51:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5780",
+        "likeCount": "415",
+        "commentCount": "27"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1015"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-28T00:50:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3063",
+        "likeCount": "27",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1016"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-12T20:20:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "16181",
+        "likeCount": "1027",
+        "commentCount": "45"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1017"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-09T04:27:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "1781",
+        "likeCount": "21",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1018"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T08:47:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2092",
+        "likeCount": "67",
+        "commentCount": "4"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1019"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-20T23:35:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "7992",
+        "likeCount": "314",
+        "commentCount": "21"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1020"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-05T03:49:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2457",
+        "likeCount": "29",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1021"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-06T06:16:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "1055",
+        "likeCount": "23",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1022"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-16T19:05:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "9561",
+        "likeCount": "310",
+        "commentCount": "18"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1023"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-13T02:34:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "2747",
+        "likeCount": "75",
+        "commentCount": "5"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1024"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-23T14:44:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9141",
+        "likeCount": "348",
+        "commentCount": "38"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1025"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-29T13:30:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9442",
+        "likeCount": "443",
+        "commentCount": "21"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1026"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-09T23:26:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2042",
+        "likeCount": "24",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1027"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T20:51:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6661",
+        "likeCount": "393",
+        "commentCount": "13"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1028"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-22T02:44:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1007",
+        "likeCount": "16",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1029"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-21T13:10:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "8299",
+        "likeCount": "737",
+        "commentCount": "62"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1030"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T07:57:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5064",
+        "likeCount": "297",
+        "commentCount": "22"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1031"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-09T18:02:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "9220",
+        "likeCount": "230",
+        "commentCount": "19"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1032"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-27T05:22:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1596",
+        "likeCount": "9",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1033"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-30T19:28:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6669",
+        "likeCount": "383",
+        "commentCount": "37"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1034"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-14T14:55:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1843",
+        "likeCount": "67",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1035"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-14T05:23:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "2517",
+        "likeCount": "59",
+        "commentCount": "5"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1036"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-23T16:36:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3955",
+        "likeCount": "165",
+        "commentCount": "15"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1037"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-05T00:41:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "859",
+        "likeCount": "12",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1038"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-15T18:06:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2752",
+        "likeCount": "104",
+        "commentCount": "5"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1039"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-20T01:45:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2053",
+        "likeCount": "28",
+        "commentCount": "2"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1040"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-11T06:11:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "628",
+        "likeCount": "9",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1041"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-10T11:20:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2019",
+        "likeCount": "65",
+        "commentCount": "4"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1042"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-05T22:38:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "7130",
+        "likeCount": "191",
+        "commentCount": "17"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1043"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-15T03:14:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2248",
+        "likeCount": "34",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1044"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-24T02:35:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3552",
+        "likeCount": "38",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1045"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T12:10:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5193",
+        "likeCount": "498",
+        "commentCount": "34"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1046"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T20:43:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "8319",
+        "likeCount": "376",
+        "commentCount": "32"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1047"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-17T10:46:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "5903",
+        "likeCount": "251",
+        "commentCount": "14"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1048"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-28T12:39:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "7026",
+        "likeCount": "304",
+        "commentCount": "16"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1049"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-05T15:03:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "4695",
+        "likeCount": "66",
+        "commentCount": "4"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1050"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-11T05:40:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2453",
+        "likeCount": "24",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1051"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T01:04:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "799",
+        "likeCount": "9",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1052"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-10T09:36:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5617",
+        "likeCount": "240",
+        "commentCount": "15"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1053"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-10T05:01:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2407",
+        "likeCount": "11",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1054"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-16T03:20:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1695",
+        "likeCount": "11",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1055"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-15T04:22:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "606",
+        "likeCount": "10",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1056"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-12T00:45:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1181",
+        "likeCount": "19",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1057"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T00:26:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1461",
+        "likeCount": "17",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1058"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-15T02:24:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "2295",
+        "likeCount": "56",
+        "commentCount": "4"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1059"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-26T19:02:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "4449",
+        "likeCount": "122",
+        "commentCount": "5"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1060"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T05:30:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2100",
+        "likeCount": "15",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1061"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-07T08:13:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9250",
+        "likeCount": "578",
+        "commentCount": "57"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1062"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T20:15:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "8896",
+        "likeCount": "826",
+        "commentCount": "88"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1063"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-27T14:27:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1746",
+        "likeCount": "51",
+        "commentCount": "2"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1064"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T07:32:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "3628",
+        "likeCount": "78",
+        "commentCount": "4"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1065"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-26T04:19:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "1256",
+        "likeCount": "11",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1066"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T01:17:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "1278",
+        "likeCount": "19",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1067"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-23T00:03:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2067",
+        "likeCount": "13",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1068"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T00:45:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3762",
+        "likeCount": "96",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1069"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T14:45:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9736",
+        "likeCount": "183",
+        "commentCount": "10"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1070"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-16T12:47:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3164",
+        "likeCount": "122",
+        "commentCount": "6"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1071"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-18T23:31:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "4412",
+        "likeCount": "186",
+        "commentCount": "7"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1072"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-13T19:06:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6645",
+        "likeCount": "535",
+        "commentCount": "37"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1073"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-01T07:11:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "4214",
+        "likeCount": "269",
+        "commentCount": "10"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1074"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-06T05:00:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1487",
+        "likeCount": "19",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1075"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-27T15:49:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "2092",
+        "likeCount": "34",
+        "commentCount": "3"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1076"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-31T06:15:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "693",
+        "likeCount": "7",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1077"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-27T07:25:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5148",
+        "likeCount": "149",
+        "commentCount": "11"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1078"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-13T19:54:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "10271",
+        "likeCount": "406",
+        "commentCount": "35"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1079"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T00:23:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "1894",
+        "likeCount": "24",
+        "commentCount": "2"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1080"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:55:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "1031",
+        "likeCount": "7",
+        "commentCount": "0"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1081"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-28T06:51:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "819",
+        "likeCount": "16",
+        "commentCount": "1"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1082"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-17T14:48:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6094",
+        "likeCount": "258",
+        "commentCount": "19"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1083"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-14T17:18:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "6224",
+        "likeCount": "340",
+        "commentCount": "34"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1084"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-06T20:14:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "6907",
+        "likeCount": "297",
+        "commentCount": "21"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1085"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-23T16:49:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "3786",
+        "likeCount": "236",
+        "commentCount": "14"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1086"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-11T09:46:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "4258",
+        "likeCount": "183",
+        "commentCount": "17"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1087"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T09:35:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "5581",
+        "likeCount": "158",
+        "commentCount": "8"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1088"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-08T13:31:00+0000",
+        "categoryLabel": "Short"
+      },
+      "statistics": {
+        "viewCount": "9896",
+        "likeCount": "877",
+        "commentCount": "72"
+      }
+    },
+    {
+      "id": {
+        "videoId": "youtube_1089"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-19T22:19:00+0000",
+        "categoryLabel": "Long-form Video"
+      },
+      "statistics": {
+        "viewCount": "5382",
+        "likeCount": "182",
+        "commentCount": "12"
+      }
+    }
+  ]
+}
